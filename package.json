@@ -1,0 +1,12 @@
+{
+  "name": "kompas-kebijakan-sekolah",
+  "private": true,
+  "scripts": {
+    "stage": "node scripts/stage.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@netlify/identity": "^2.0.1",
+    "cheerio": "^1.2.0"
+  }
+}

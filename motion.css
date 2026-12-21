@@ -95,23 +95,178 @@ body.no-animations .motion-rise.motion-in {
   transition: none;
 }
 
-#page-home .hero-mesh {
-  background-image:
-    linear-gradient(115deg, rgba(11, 10, 36, .92) 0%, rgba(30, 27, 75, .78) 45%, rgba(15, 47, 61, .35) 100%),
-    url("/img/hero-bg.png");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+body:has(#page-studio.active) #mascotWidget {
+  display: none;
 }
 
+#page-home .school-hero,
 #authGate {
-  background-image:
-    radial-gradient(900px 600px at 80% 20%, rgba(109, 40, 217, .35), transparent 65%),
-    linear-gradient(100deg, rgba(11, 10, 36, .96) 0%, rgba(11, 10, 36, .78) 38%, rgba(11, 10, 36, .25) 70%, rgba(11, 10, 36, .55) 100%),
-    url("/img/login-bg.png");
-  background-size: auto, auto, cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  background:
+    radial-gradient(ellipse at 95% 10%, #23655a70, transparent 60%),
+    radial-gradient(ellipse at 4% 100%, #47388580, transparent 65%),
+    #100f28;
+}
+
+#authGate .auth-shell {
+  max-width: 1160px;
+  gap: clamp(32px, 6vw, 88px);
+}
+
+#authGate #authCanvas {
+  opacity: .19;
+}
+
+#authGate .auth-card {
+  background: linear-gradient(155deg, #323452, #201f3b);
+}
+
+#authGate .auth-card::before {
+  background: linear-gradient(140deg, #a8f5db8c, transparent 55%, #9484ef8c);
+  animation: none;
+}
+
+#authGate .auth-feats {
+  margin-top: 18px;
+}
+
+#page-home .school-hero-copy h2 {
+  max-width: 16ch;
+  font-size: clamp(1.9rem, 3.8vw, 3.6rem);
+  letter-spacing: -.045em;
+  line-height: 1.08;
+}
+
+.school-editorial {
+  min-width: 0;
+}
+
+.auth-editorial {
+  margin-top: 20px;
+}
+
+.school-editorial-heading {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 0 2px 8px;
+  color: #c2f6e4;
+  font: 600 .625rem/1.4 'JetBrains Mono', monospace;
+  letter-spacing: .11em;
+}
+
+.school-editorial-heading span:first-child::before {
+  content: '';
+  display: inline-block;
+  width: .5rem;
+  height: .5rem;
+  margin-right: .45rem;
+  border: 1px solid #98f2d1;
+  transform: rotate(45deg);
+}
+
+.school-mosaic {
+  display: grid;
+  grid-template-columns: 1.14fr 1fr;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  aspect-ratio: 4 / 3;
+  padding: 7px;
+  border: 1px solid #cef8e53d;
+  border-radius: 20px;
+  background: #0b152b8c;
+  box-shadow: 0 22px 42px -22px #050516;
+}
+
+.auth-editorial .school-mosaic {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1fr);
+  height: clamp(92px, 12vw, 150px);
+  aspect-ratio: auto;
+}
+
+.school-hero .school-frame-teacher {
+  grid-row: span 2;
+}
+
+.school-frame {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 0;
+  border-radius: 12px;
+  background: #233348;
+}
+
+.school-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.auth-editorial .school-frame-teacher img {
+  object-position: center 45%;
+}
+
+.school-frame figcaption {
+  position: absolute;
+  z-index: 1;
+  inset: auto auto 5px 5px;
+  display: flex;
+  align-items: baseline;
+  gap: .35em;
+  padding: .3em .55em .35em;
+  border-radius: 6px;
+  background: #222039;
+  color: #fff;
+  font: 800 clamp(.75rem, 1.3vw, 1.125rem)/1.1 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.school-frame figcaption span {
+  color: #b3f7df;
+  font: 600 .62em/1 'JetBrains Mono', monospace;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  body:not(.no-animations) #authGate .school-frame,
+  body:not(.no-animations, .auth-locked) .school-hero .school-frame {
+    animation: school-card-rise .7s cubic-bezier(.16, 1, .3, 1) both;
+  }
+
+  body:not(.no-animations) .school-frame:nth-child(2) { animation-delay: .12s; }
+  body:not(.no-animations) .school-frame:nth-child(3) { animation-delay: .24s; }
+
+  body:not(.no-animations) .school-frame img {
+    transition: transform .65s cubic-bezier(.16, 1, .3, 1);
+  }
+
+  @media (hover: hover) {
+    body:not(.no-animations) .school-frame:hover img { transform: scale(1.08); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #authGate #authCanvas { visibility: hidden; }
+}
+
+@keyframes school-card-rise {
+  from { opacity: 0; transform: translateY(10px) scale(.97); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 900px) {
+  #authGate .auth-shell { gap: 20px; }
+  .school-hero .school-mosaic { max-height: 300px; aspect-ratio: 1.6; }
+}
+
+@media (max-width: 480px) {
+  #authGate .auth-shell { padding-block: 22px; }
+  #authGate .auth-brand { margin-bottom: 12px; }
+  #authGate .auth-title { font-size: clamp(1.6rem, 8vw, 2.5rem); }
+  .auth-editorial { margin-top: 13px; }
+  #page-home .school-hero-actions { gap: 8px; }
+  #page-home .school-hero-actions button { padding-inline: 10px; font-size: .75rem; }
 }
 
 @media (max-width: 960px) {
