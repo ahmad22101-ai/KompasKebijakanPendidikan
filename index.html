@@ -58,7 +58,24 @@ tailwind.config = {
       </div>
       <span class="auth-kicker"><span class="w-2 h-2 rounded-full bg-teal-300 animate-pulse"></span>Platform simulasi kebijakan berbasis AI</span>
       <h1 id="authTitle" class="auth-title">Dua Lensa,<br><em>Satu Arah</em> Kebijakan.</h1>
-      <p class="auth-sub">Masuk untuk menguji rancangan kebijakan sekolah, scraping draf regulasi dari JDIH, dan berkonsultasi dengan asisten AI — semuanya dalam satu ruang kerja.</p>
+      <p class="auth-sub">Uji rancangan kebijakan sekolah, telusuri regulasi JDIH, dan konsultasikan draf Anda dengan asisten AI.</p>
+      <div class="school-editorial auth-editorial">
+        <div class="school-editorial-heading"><span>SUDUT PANDANG</span><span>SEKOLAH INDONESIA</span></div>
+        <div class="school-mosaic">
+          <figure class="school-frame school-frame-student">
+            <img src="/assets/kompas-siswa.svg" alt="Dua siswa berseragam putih, satu membawa buku" decoding="async">
+            <figcaption><span>01</span> Siswa</figcaption>
+          </figure>
+          <figure class="school-frame school-frame-teacher">
+            <img src="/assets/kompas-guru.svg" alt="Guru memegang buku terbuka di depan papan tulis" decoding="async">
+            <figcaption><span>02</span> Guru</figcaption>
+          </figure>
+          <figure class="school-frame school-frame-campus">
+            <img src="/assets/kompas-sekolah.svg" alt="Gedung sekolah beratap merah dengan bendera Merah Putih" decoding="async">
+            <figcaption><span>03</span> Sekolah</figcaption>
+          </figure>
+        </div>
+      </div>
       <div class="auth-feats">
         <div class="auth-feat"><b>6</b><span>Modul kebijakan sekolah siap uji</span></div>
         <div class="auth-feat"><b>16</b><span>Indikator regulasi &amp; konteks</span></div>
@@ -290,11 +307,10 @@ tailwind.config = {
 
     <!-- ==================== PAGE 1: BERANDA ==================== -->
     <section id="page-home" class="page-section active space-y-7">
-      <!-- Hero Banner dengan Adegan Kartun Kampus Indonesia -->
-      <div class="hero-mesh rounded-3xl p-6 sm:p-8 lg:p-10 text-white shadow-xl">
+      <div class="hero-mesh school-hero rounded-3xl p-6 sm:p-8 lg:p-10 text-white shadow-xl">
         <div class="hero-grid-pattern absolute inset-0 pointer-events-none"></div>
         <div class="relative z-10 grid lg:grid-cols-12 gap-6 lg:gap-8 items-center">
-          <div class="lg:col-span-7 space-y-5">
+          <div class="lg:col-span-7 space-y-5 school-hero-copy">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-[11px] font-semibold tracking-wide text-teal-200">
               <span class="w-2 h-2 rounded-full bg-teal-300 animate-pulse"></span>
               PLATFORM SIMULASI &amp; ANALISIS REGULASI BERBASIS AI
@@ -305,7 +321,7 @@ tailwind.config = {
             <p class="text-sm sm:text-[15px] text-indigo-100/90 leading-relaxed max-w-xl">
               Uji rancangan kebijakan sekolah sebelum ditetapkan. Selaraskan pasal internal dengan regulasi pemerintah melalui analisis Gemini AI sekaligus ukur kelayakan nyata berdasarkan kapasitas sekolah Anda.
             </p>
-            <div class="flex flex-wrap gap-3 pt-1">
+            <div class="school-hero-actions flex flex-wrap gap-3 pt-1">
               <button onclick="navigate('policy')" class="btn-press inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-indigo-950 font-display font-bold text-sm shadow-lg hover:bg-indigo-50">
                 Mulai Simulasi <span>→</span>
               </button>
@@ -324,43 +340,22 @@ tailwind.config = {
             </div>
           </div>
 
-          <!-- Adegan Kartun Kampus Sekolah Indonesia -->
-          <div id="heroParallaxWrap" class="lg:col-span-5 relative flex items-center justify-center min-h-[250px] transition-transform duration-150 ease-out">
-            <!-- Floating Badge 1 -->
-            <div class="float-badge-1 hidden sm:flex absolute -top-2 left-0 lg:-left-3 z-20 items-center gap-2 px-3 py-2 rounded-2xl bg-white/15 backdrop-blur-md border border-white/25 shadow-lg">
-              <div class="w-7 h-7 rounded-lg bg-indigo-500/70 flex items-center justify-center">
-                <svg class="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 8l7-3 7 3M3 14h6l-3 5-3-5zm12 0h6l-3 5-3-5z"/></svg>
-              </div>
-              <div>
-                <div class="text-[10px] font-bold text-indigo-100 uppercase tracking-wider">Lensa Regulasi</div>
-                <div class="text-[11px] font-semibold text-white">Pasal Terpetakan AI</div>
-              </div>
+          <div class="lg:col-span-5 school-editorial">
+            <div class="school-editorial-heading"><span>SUDUT PANDANG</span><span>SEKOLAH INDONESIA</span></div>
+            <div class="school-mosaic">
+              <figure class="school-frame school-frame-teacher">
+                <img src="/assets/kompas-guru.svg" alt="Guru memegang buku terbuka di depan papan tulis" loading="lazy" decoding="async">
+                <figcaption><span>01</span> Guru</figcaption>
+              </figure>
+              <figure class="school-frame school-frame-student">
+                <img src="/assets/kompas-siswa.svg" alt="Dua siswa berseragam putih, satu membawa buku" loading="lazy" decoding="async">
+                <figcaption><span>02</span> Siswa</figcaption>
+              </figure>
+              <figure class="school-frame school-frame-campus">
+                <img src="/assets/kompas-sekolah.svg" alt="Gedung sekolah beratap merah dengan bendera Merah Putih" loading="lazy" decoding="async">
+                <figcaption><span>03</span> Sekolah</figcaption>
+              </figure>
             </div>
-
-            <!-- Floating Badge 2 -->
-            <div class="float-badge-2 hidden sm:flex absolute -bottom-1 right-0 lg:-right-2 z-20 items-center gap-2 px-3 py-2 rounded-2xl bg-white/15 backdrop-blur-md border border-white/25 shadow-lg">
-              <div class="w-7 h-7 rounded-lg bg-teal-500/70 flex items-center justify-center">
-                <svg class="w-4 h-4 text-teal-100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14"/></svg>
-              </div>
-              <div>
-                <div class="text-[10px] font-bold text-teal-200 uppercase tracking-wider">Lensa Konteks</div>
-                <div class="text-[11px] font-semibold text-white">Kelayakan Nyata</div>
-              </div>
-            </div>
-
-            <!-- Main Cartoon Campus Scene SVG -->
-            <div class="scene3d" onclick="cartoonClickEffect(this, event, 'Selamat datang di Kompas Kebijakan Sekolah! 🧭')" style="cursor:pointer">
-  <div class="scene3d-sway"><div class="scene3d-inner" id="heroScene">
-    <div class="s-layer s-floor"></div>
-    <div class="s-layer" style="left:0;top:22%;width:100%;transform:translateZ(14px)"><svg viewBox="0 0 440 220" style="filter:drop-shadow(0 0 8px rgba(94,234,212,.9))"><path class="wave-flow" d="M120 160 C190 40 270 200 350 70" fill="none" stroke="#5EEAD4" stroke-width="3.5" stroke-linecap="round"/><path class="wave-flow" style="animation-duration:3.4s" d="M110 175 C200 80 280 210 360 90" fill="none" stroke="#FDE68A" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/></svg></div>
-    <div class="s-layer drop" style="right:-4%;bottom:7%;width:66%;transform:translateZ(26px);opacity:.82"><div class="fl-c"><svg viewBox="0 0 260 110"><g fill="url(#gWall)" stroke="#5EEAD4" stroke-opacity=".6"><rect x="6" y="58" width="52" height="46" rx="3"/><rect x="202" y="58" width="52" height="46" rx="3"/><rect x="62" y="36" width="136" height="68" rx="4"/><path d="M52 36 L130 6 L208 36Z"/></g><rect x="112" y="68" width="36" height="36" rx="3" fill="#134E4A" fill-opacity=".8"/><g fill="#CCFBF1" fill-opacity=".85"><rect x="74" y="52" width="20" height="16" rx="2"/><rect x="166" y="52" width="20" height="16" rx="2"/><rect x="74" y="78" width="20" height="16" rx="2"/><rect x="166" y="78" width="20" height="16" rx="2"/><rect x="16" y="70" width="14" height="14" rx="2"/><rect x="230" y="70" width="14" height="14" rx="2"/></g><line x1="130" y1="6" x2="130" y2="-14" stroke="#E2E8F0" stroke-width="2"/><g class="anim-flag"><rect x="131" y="-14" width="22" height="7" fill="#DC2626"/><rect x="131" y="-7" width="22" height="7" fill="#fff"/></g></svg></div></div>
-    <div class="s-layer drop" style="left:-3%;top:56%;width:16%;transform:translateZ(64px) rotate(-10deg)"><div class="fl-b"><svg viewBox="0 0 70 90"><path d="M8 6 H56 Q64 6 64 14 V74 Q64 84 54 84 H14 Q6 84 6 76 Z" fill="url(#gPaper)" stroke="#C7D2FE"/><path d="M8 6 Q-2 10 8 18" fill="#CBD5E1"/><rect x="16" y="20" width="34" height="4" rx="2" fill="#6366F1"/><rect x="16" y="32" width="38" height="3" rx="1.5" fill="#94A3B8"/><rect x="16" y="41" width="30" height="3" rx="1.5" fill="#94A3B8"/><rect x="16" y="50" width="36" height="3" rx="1.5" fill="#94A3B8"/><circle cx="48" cy="68" r="8" fill="url(#gGold)"/><path d="M44 68 l3 3 5-6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
-    <div class="s-layer drop" style="left:40%;top:-5%;width:12%;transform:translateZ(36px) rotate(9deg)"><div class="fl-c"><svg viewBox="0 0 70 90"><path d="M8 6 H56 Q64 6 64 14 V74 Q64 84 54 84 H14 Q6 84 6 76 Z" fill="url(#gPaper)" stroke="#C7D2FE"/><path d="M8 6 Q-2 10 8 18" fill="#CBD5E1"/><rect x="16" y="20" width="34" height="4" rx="2" fill="#6366F1"/><rect x="16" y="32" width="38" height="3" rx="1.5" fill="#94A3B8"/><rect x="16" y="41" width="30" height="3" rx="1.5" fill="#94A3B8"/><rect x="16" y="50" width="36" height="3" rx="1.5" fill="#94A3B8"/><circle cx="48" cy="68" r="8" fill="url(#gGold)"/><path d="M44 68 l3 3 5-6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
-    <div class="s-layer drop" style="left:9%;top:30%;width:44%;transform:translateZ(118px)"><div class="fl-a"><span class="block" data-compass="hero"></span></div></div>
-    <div class="s-layer drop" style="right:0;top:2%;width:56%;transform:translateZ(96px)"><div class="fl-b"><svg viewBox="0 0 240 150"><ellipse cx="120" cy="144" rx="92" ry="6" fill="rgba(0,0,0,.2)"/><rect x="34" y="6" width="46" height="34" rx="10" fill="url(#gMetal)"/><rect x="160" y="6" width="46" height="34" rx="10" fill="url(#gMetal)"/><rect x="8" y="26" width="98" height="112" rx="49" fill="url(#gMetal)"/><rect x="134" y="26" width="98" height="112" rx="49" fill="url(#gMetal)"/><rect x="88" y="62" width="64" height="38" rx="14" fill="url(#gMetal)"/><circle cx="120" cy="80" r="13" fill="url(#gGold)"/><circle cx="120" cy="80" r="6" fill="#1E1B4B"/><circle cx="57" cy="82" r="43" fill="url(#gGold)"/><circle cx="57" cy="82" r="37" fill="#0F0E2E"/><circle class="lens-glow" cx="57" cy="82" r="33" fill="url(#gLensA)"/><ellipse cx="45" cy="68" rx="12" ry="7" fill="#fff" opacity=".55" transform="rotate(-30 45 68)"/><circle cx="183" cy="82" r="43" fill="url(#gGold)"/><circle cx="183" cy="82" r="37" fill="#0F0E2E"/><circle class="lens-glow" style="animation-delay:-1.4s" cx="183" cy="82" r="33" fill="url(#gLensB)"/><ellipse cx="171" cy="68" rx="12" ry="7" fill="#fff" opacity=".55" transform="rotate(-30 171 68)"/><path d="M14 52 Q20 36 38 32" stroke="#fff" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M140 52 Q146 36 164 32" stroke="#fff" stroke-opacity=".35" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div></div>
-    <div class="s-layer" style="left:46%;top:8%;width:6%;transform:translateZ(60px)"><svg viewBox="0 0 24 24" class="anim-sparkle" style="animation-delay:0s"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4Z" fill="#FDE68A"/></svg></div><div class="s-layer" style="left:88%;top:44%;width:5%;transform:translateZ(60px)"><svg viewBox="0 0 24 24" class="anim-sparkle" style="animation-delay:0.8s"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4Z" fill="#5EEAD4"/></svg></div><div class="s-layer" style="left:4%;top:58%;width:5%;transform:translateZ(60px)"><svg viewBox="0 0 24 24" class="anim-sparkle" style="animation-delay:1.4s"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4Z" fill="#FFFFFF"/></svg></div><div class="s-layer" style="left:60%;top:72%;width:4%;transform:translateZ(60px)"><svg viewBox="0 0 24 24" class="anim-sparkle" style="animation-delay:0.4s"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4Z" fill="#FDE68A"/></svg></div>
-  </div></div>
-</div>
           </div>
         </div>
       </div>
@@ -1085,6 +1080,7 @@ tailwind.config = {
         <div id="webSearchResultBox" class="hidden p-4 rounded-xl bg-white border border-slate-200 space-y-3 text-xs">
           <div id="webSearchText" class="text-slate-700 leading-relaxed whitespace-pre-wrap"></div>
           <div id="webSearchSources" class="flex flex-wrap gap-1.5 pt-2 border-t border-slate-100"></div>
+          <iframe id="webSearchSuggestions" class="hidden w-full border-0" height="88" title="Saran penelusuran Google" sandbox="allow-popups"></iframe>
           <button onclick="sendWebSearchToScraper()" class="btn-press px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 text-[11px] font-semibold">Salin ke Kotak Ekstraksi di Bawah ↓</button>
         </div>
       </div>
@@ -1107,7 +1103,7 @@ tailwind.config = {
               <button onclick="tryFetchUrl()" class="btn-press px-3.5 py-2 rounded-xl bg-white border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-100">Scrape URL</button>
               <a href="https://peraturan.bpk.go.id" target="_blank" rel="noopener" class="btn-press px-3.5 py-2 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-semibold inline-flex items-center gap-1">Portal JDIH BPK ↗</a>
             </div>
-            <p class="text-[10.5px] text-slate-500">Halaman diambil lewat server scraping (bebas blokir CORS) — mendukung HTML dan PDF. Bila situs sumber menolak, salin teks lalu tempel di bawah.</p>
+            <p class="text-[10.5px] text-slate-500">Mendukung HTML dan PDF hingga 4 MB dari sumber resmi yang tercantum di Studio. Untuk sumber lain, unggah PDF atau tempel teks di bawah.</p>
           </div>
 
           <div>
@@ -1314,12 +1310,12 @@ async function callGeminiAPI(prompt, { systemInstruction = "", expectJson = fals
         window.KompasAuth?.requireLogin("Sesi Anda berakhir. Silakan masuk kembali untuk memakai fitur AI.");
         throw new Error("Perlu masuk terlebih dahulu");
       }
-      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      if (!res.ok) throw Object.assign(new Error(data.error || `HTTP ${res.status}`), { status: res.status });
       if (!data.text) throw new Error("Respons AI kosong.");
-      return { text: data.text, sources: data.sources || [] };
+      return { text: data.text, sources: data.sources || [], searchSuggestions: data.searchSuggestions || "" };
     } catch (err) {
       lastErr = err;
-      if (/masuk/i.test(err.message) || i === retries - 1) throw err;
+      if (/masuk/i.test(err.message) || (err.status && err.status < 500) || i === retries - 1) throw err;
       await new Promise(r => setTimeout(r, 1200 * Math.pow(2, i)));
     }
   }
@@ -1332,7 +1328,7 @@ async function extractPdfTextFromBase64(b64) {
   pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
   const bin = atob(b64), bytes = new Uint8Array(bin.length);
   for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-  const pdf = await pdfjsLib.getDocument({ data: bytes }).promise;
+  const pdf = await pdfjsLib.getDocument({ data: bytes, isEvalSupported: false }).promise;
   let out = "";
   for (let n = 1; n <= Math.min(pdf.numPages, 80); n++) {
     const page = await pdf.getPage(n);
@@ -1355,7 +1351,10 @@ async function scrapeUrlServer(url) {
     throw new Error("Perlu masuk terlebih dahulu");
   }
   if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
-  if (data.kind === "pdf") data.text = await extractPdfTextFromBase64(data.base64);
+  if (data.kind === "pdf") {
+    data.text = await extractPdfTextFromBase64(data.base64);
+    if (!data.text) throw new Error("PDF ini tidak memiliki teks yang bisa dibaca. Gunakan PDF berbasis teks atau tempel isinya.");
+  }
   return data;
 }
 
@@ -1776,16 +1775,6 @@ function hideAIModal() {
   clearInterval(aiStatusTimer);
 }
 
-// Parallax halus Hero Banner pada layar desktop
-document.addEventListener("mousemove", e => {
-  if (document.body.classList.contains("no-animations") || window.innerWidth < 1024) return;
-  const wrap = $("heroParallaxWrap");
-  if (!wrap || !$("page-home")?.classList.contains("active")) return;
-  const dx = (e.clientX / window.innerWidth - 0.5) * 10;
-  const dy = (e.clientY / window.innerHeight - 0.5) * 8;
-  wrap.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
-});
-
 // ==================== PROFIL SEKOLAH & INFOGRAFIS REAL-TIME ====================
 function getProfile() {
   return {
@@ -2084,7 +2073,7 @@ async function handleDocumentUpload(event) {
       if (!window.pdfjsLib) throw new Error("Library PDF.js belum termuat.");
       pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
       const buf = await file.arrayBuffer();
-      const pdf = await pdfjsLib.getDocument({ data: buf }).promise;
+      const pdf = await pdfjsLib.getDocument({ data: buf, isEvalSupported: false }).promise;
       pageCount = pdf.numPages;
       const chunks = [];
       for (let i = 1; i <= Math.min(pdf.numPages, 40); i++) {
@@ -2202,8 +2191,8 @@ function loadDocIntoScraper(docId) {
 
 async function tryFetchUrl() {
   const url = $("scrapeUrl")?.value.trim();
-  if (!url || !/^https?:\/\//i.test(url)) {
-    showToast("Masukkan URL resmi yang diawali http:// atau https://", "warning");
+  if (!url || !/^https:\/\//i.test(url)) {
+    showToast("Masukkan tautan HTTPS dari JDIH resmi.", "warning");
     return;
   }
   showToast("Mengambil halaman lewat server scraping...");
@@ -2239,7 +2228,7 @@ function setDraftScrapeUrl(url) {
 async function runDraftScrape(urlOverride) {
   const inp = $("draftScrapeUrl");
   const url = (urlOverride || inp?.value || "").trim();
-  if (!/^https?:\/\//i.test(url)) { showToast("Masukkan URL draf kebijakan (http/https).", "warning"); return; }
+  if (!/^https:\/\//i.test(url)) { showToast("Masukkan tautan HTTPS dari JDIH resmi.", "warning"); return; }
   if (inp) inp.value = url;
   const btn = $("btnDraftScrape"), loader = $("draftScrapeLoader"), out = $("draftScrapeResult");
   btn.disabled = true; loader.classList.remove("hidden"); out.classList.add("hidden");
@@ -2942,13 +2931,20 @@ async function runGroundedRegulationSearch() {
   try {
     const sys = "Anda adalah asisten peneliti regulasi pendidikan Indonesia. Ringkas substansi peraturan resmi secara akurat, sebutkan nomor/tahun/pasal utama bila terkonfirmasi, dan ingatkan verifikasi naskah lengkap di JDIH resmi.";
     const prompt = `Cari informasi terbaru dari sumber resmi pemerintah Indonesia terkait: "${q}". Jelaskan nama peraturan, nomor & tahun, serta poin-poin ketentuan utama yang relevan bagi kebijakan sekolah.`;
-    const { text, sources } = await callGeminiAPI(prompt, { systemInstruction: sys, useSearch: true });
+    const { text, sources, searchSuggestions } = await callGeminiAPI(prompt, { systemInstruction: sys, useSearch: true });
     state.lastWebSearchSummary = text;
     txtEl.textContent = text;
     srcEl.innerHTML = sources.length
       ? `<div class="w-full text-[10px] font-bold uppercase text-slate-400 mb-1">Sumber Web Terdeteksi:</div>` +
         sources.map(s => `<a href="${escapeHTML(s.uri)}" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200 text-[10.5px] font-semibold hover:bg-indigo-100">${escapeHTML(s.title)} ↗</a>`).join("")
       : `<span class="text-[10.5px] text-slate-400">Tidak ada tautan sitasi tambahan yang dikembalikan.</span>`;
+    const suggestions = $("webSearchSuggestions");
+    suggestions.classList.toggle("hidden", !searchSuggestions);
+    if (searchSuggestions) {
+      suggestions.srcdoc = `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:"><style>body{margin:0}</style>${searchSuggestions}`;
+    } else {
+      suggestions.removeAttribute("srcdoc");
+    }
     box.classList.remove("hidden");
     showToast("Ringkasan regulasi berhasil ditemukan!", "success");
   } catch (err) {
@@ -3353,7 +3349,7 @@ window.addEventListener("DOMContentLoaded", () => {
     let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(size, 160); });
   }
 
-  // ---- Parallax latar, tilt hero & kartu 3D ----
+  // ---- Parallax latar & kartu 3D ----
   let curTilt = null;
   function resetTilt(el){ if (el) { el.style.transform = ''; } }
   document.addEventListener('mousemove', e => {
@@ -3361,14 +3357,6 @@ window.addEventListener("DOMContentLoaded", () => {
     if (stage && window.innerWidth >= 1024) {
       stage.style.setProperty('--px', ((e.clientX / window.innerWidth - .5) * 26).toFixed(1));
       stage.style.setProperty('--py', ((e.clientY / window.innerHeight - .5) * 20).toFixed(1));
-    }
-    const hs = document.getElementById('heroScene');
-    if (hs && document.getElementById('page-home')?.classList.contains('active') && window.innerWidth >= 1024) {
-      const r = hs.getBoundingClientRect();
-      const x = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (window.innerWidth / 2)));
-      const y = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (window.innerHeight / 2)));
-      hs.style.setProperty('--ry', (x * 14).toFixed(1) + 'deg');
-      hs.style.setProperty('--rx', (-y * 9).toFixed(1) + 'deg');
     }
     const el = e.target.closest ? e.target.closest('.tilt') : null;
     if (curTilt && curTilt !== el) { resetTilt(curTilt); curTilt = null; }

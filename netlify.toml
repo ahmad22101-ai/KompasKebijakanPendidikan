@@ -1,0 +1,10 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "npm run stage"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[dev]
+  framework = "#static"
+  publish = "."
